@@ -2,3 +2,4 @@ Welcome to the **bridgethegame** project wiki.
 This space is used as a working blog, documenting the journey of building this project, from early ideas to technical execution.
 
 - [Let's start again](https://github.com/bmeunier/bridgethegame/wiki/Let's-start,-again.) (2025-09-18)
+- [Importing The Game into Podbean: one-click magic](https://github.com/bmeunier/bridgethegame/wiki/Importing-The-Game-into-Podbean:-one%E2%80%90click-magic (2025-09-18)
