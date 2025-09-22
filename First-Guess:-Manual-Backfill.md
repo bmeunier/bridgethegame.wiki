@@ -1,4 +1,4 @@
-September 18, 2025
+_September 18, 2025_
 
 So here’s my first guess. I’m starting with manual backfill. Why? Because every podcast has a past. If you only capture new episodes, you miss the real treasure: the backlog of hundreds of hours of audio that already exist. I want to do this with all the episodes I migrated over to [bridgethegame.podbean.com](https://bridgethegame.podbean.com/).  
 
