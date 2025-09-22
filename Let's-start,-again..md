@@ -1,4 +1,4 @@
-2025-09-18
+_September 18, 2025_
 
 I’ve been obsessed with turning podcasts into something more useful than just a stream of audio. Take *The Game* podcast. It’s packed with insights, but once an episode is out, the content gets buried. Podbean and other hosts give you transcripts, sometimes even auto-chapters, but they’re flat. No speaker IDs. No way to search across hundreds of episodes. Basically a pile of text.
 
