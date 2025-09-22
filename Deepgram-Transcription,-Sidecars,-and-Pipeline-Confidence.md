@@ -1,4 +1,4 @@
-September 22, 2025
+_September 22, 2025_
 
 So, I'm not quite there yet, but I'm nearing the end of the **Deepgram Transcription Service**. I'm working on integrating Deepgram for word-level transcription, building the JSON scaffolding for diarization, and ensuring everything flows smoothly end-to-end through Inngest.
 
