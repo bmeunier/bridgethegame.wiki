@@ -1,3 +1,5 @@
+September 18, 2025
+
 So here’s my first guess. I’m starting with manual backfill. Why? Because every podcast has a past. If you only capture new episodes, you miss the real treasure: the backlog of hundreds of hours of audio that already exist. I want to do this with all the episodes I migrated over to [bridgethegame.podbean.com](https://bridgethegame.podbean.com/).  
 
 The idea is simple. I want to run a script, pick one or multiple episodes, and send them into my pipeline. In practice, that means wiring up Inngest, pulling metadata from Podbean, and just logging it. That’s all. No transcription, no diarization yet. Just proving I can catch the ball from Podbean and see it land inside my system.  
