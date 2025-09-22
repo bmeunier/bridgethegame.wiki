@@ -1,3 +1,5 @@
+September 19, 2025
+
 Last time, I discussed my [first guess: manual backfill](https://github.com/bmeunier/bridgethegame/wiki/First-Guess:-Manual-Backfill). I simplified the problem to its core while exploring [Inngest](https://www.inngest.com/), which involved taking an episode of *The Game* podcast that I had migrated from Podbean previously and processing it through a pipeline.
 
 This phase was about: Can I trigger an event, have Inngest orchestrate it, fetch real episode data from Podbean, and see a clean log at the end?
