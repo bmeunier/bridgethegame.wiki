@@ -1,4 +1,4 @@
-September 19, 2025
+_September 19, 2025_
 
 Last time, I discussed my [first guess: manual backfill](https://github.com/bmeunier/bridgethegame/wiki/First-Guess:-Manual-Backfill). I simplified the problem to its core while exploring [Inngest](https://www.inngest.com/), which involved taking an episode of *The Game* podcast that I had migrated from Podbean previously and processing it through a pipeline.
 
